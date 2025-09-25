@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaminatRS-TEX | Робота в Сербії для іноземців</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%); }
+        .wood-texture { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23D2691E"/><path d="M0 20h100M0 40h100M0 60h100M0 80h100" stroke="%238B4513" stroke-width="1" opacity="0.3"/></svg>'); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 gradient-bg rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">L</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-lg sm:text-xl font-bold text-gray-900">LaminatRS</span>
+                        <span class="text-xs text-gray-600 -mt-1">TEX</span>
+                    </div>
+                </div>
+                
+                <nav class="hidden lg:flex space-x-6 xl:space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-medium transition-colors">Головна</a>
+                    <a href="#products" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-medium transition-colors">Продукція</a>
+                    <a href="#about" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-medium transition-colors">Про нас</a>
+                    <a href="#partners" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-medium transition-colors">Партнери</a>
+                    <a href="#career" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-medium transition-colors">Кар'єра</a>
+                    <a href="#contact" class="text-gray-700 hover:text-orange-600 px-3 py-2 text-sm font-medium transition-colors">Контакти</a>
+                </nav>
+
+                <div class="flex items-center space-x-2 sm:space-x-4">
+                    <div class="hidden sm:flex items-center space-x-2">
+                        <button class="flex items-center space-x-1 px-2 py-1 rounded bg-orange-100 text-orange-700 text-sm font-medium">
+                            <span>RS</span>
+                        </button>
+                        <button class="flex items-center space-x-1 px-2 py-1 rounded text-gray-600 text-sm font-medium hover:bg-gray-100">
+                            <span>EN</span>
+                        </button>
+                    </div>
+                    <button onclick="scrollToSection('contact')" class="hidden sm:block bg-orange-600 text-white px-3 sm:px-4 py-2 rounded-md hover:bg-orange-700 text-sm font-medium transition-colors">
+                        Зв'язатися
+                    </button>
+                    
+                    <!-- Mobile menu button -->
+                    <button id="mobile-menu-button" class="lg:hidden p-2 rounded-md text-gray-700 hover:text-orange-600 hover:bg-gray-100">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="lg:hidden hidden border-t bg-white">
+                <div class="px-2 pt-2 pb-3 space-y-1">
+                    <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-orange-600 hover:bg-gray-50 rounded-md">Головна</a>
+                    <a href="#products" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-orange-600 hover:bg-gray-50 rounded-md">Продукція</a>
+                    <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-orange-600 hover:bg-gray-50 rounded-md">Про нас</a>
+                    <a href="#partners" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-orange-600 hover:bg-gray-50 rounded-md">Партнери</a>
+                    <a href="#career" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-orange-600 hover:bg-gray-50 rounded-md">Кар'єра</a>
+                    <a href="#contact" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-orange-600 hover:bg-gray-50 rounded-md">Контакти</a>
+                    <div class="px-3 py-2">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <button class="flex items-center space-x-1 px-2 py-1 rounded bg-orange-100 text-orange-700 text-sm font-medium">
+                                <span>RS</span>
+                            </button>
+                            <button class="flex items-center space-x-1 px-2 py-1 rounded text-gray-600 text-sm font-medium hover:bg-gray-100">
+                                <span>EN</span>
+                            </button>
+                        </div>
+                        <button onclick="scrollToSection('contact')" class="w-full bg-orange-600 text-white px-4 py-2 rounded-md hover:bg-orange-700 text-sm font-medium">
+                            Зв'язатися з нами
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-orange-50 via-white to-gray-50 py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+                <div class="space-y-6 lg:space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 leading-tight">
+                            Якісні підлогові покриття з{' '}
+                            <span class="text-orange-600">Сербії</span>
+                        </h1>
+                        <p class="text-lg sm:text-xl text-gray-600 leading-relaxed">
+                            LaminatRS-TEX - провідна компанія з виробництва ламінату, паркету та палетів. 
+                            Ми пропонуємо роботу для іноземців з повним оформленням документів та можливістю кар'єрного росту в Європі.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 sm:gap-6">
+                        <div class="text-center">
+                            <div class="bg-orange-100 rounded-full p-3 w-12 h-12 mx-auto mb-2 flex items-center justify-center">
+                                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=100&h=100&fit=crop&crop=center" alt="Виробництво" class="w-8 h-8 rounded-full object-cover">
+                            </div>
+                            <p class="text-xs sm:text-sm font-medium text-gray-700">Виробництво</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="bg-orange-100 rounded-full p-3 w-12 h-12 mx-auto mb-2 flex items-center justify-center">
+                                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=100&h=100&fit=crop&crop=center" alt="Команда" class="w-8 h-8 rounded-full object-cover">
+                            </div>
+                            <p class="text-xs sm:text-sm font-medium text-gray-700">Команда</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="bg-orange-100 rounded-full p-3 w-12 h-12 mx-auto mb-2 flex items-center justify-center">
+                                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=100&h=100&fit=crop&crop=center" alt="Європа" class="w-8 h-8 rounded-full object-cover">
+                            </div>
+                            <p class="text-xs sm:text-sm font-medium text-gray-700">Європа</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="scrollToSection('career')" class="bg-orange-600 text-white px-6 sm:px-8 py-3 rounded-md text-base sm:text-lg font-medium hover:bg-orange-700 transition-colors">
+                            Подати заявку на роботу
+                        </button>
+                        <button onclick="scrollToSection('products')" class="border border-gray-300 text-gray-700 px-6 sm:px-8 py-3 rounded-md text-base sm:text-lg font-medium hover:bg-gray-50 transition-colors">
+                            Переглянути продукцію
+                        </button>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <img 
+                            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=600&fit=crop" 
+                            alt="Виробництво ламінату та паркету" 
+                            class="w-full h-64 sm:h-80 lg:h-96 object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <h3 class="text-white text-xl sm:text-2xl font-bold mb-2">
+                                Сучасне виробництво
+                            </h3>
+                            <p class="text-white/90 text-sm sm:text-base">
+                                Наші фахівці працюють з найновішим обладнанням для створення якісних підлогових покриттів
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating cards -->
+                    <div class="absolute -bottom-4 -left-4 bg-white rounded-lg shadow-lg p-4 hidden lg:block">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=center" alt="Співробітник" class="w-10 h-10 rounded-full object-cover">
+                            <div>
+                                <p class="text-sm font-medium text-gray-900">Марко Петрович</p>
+                                <p class="text-xs text-gray-600">Оператор виробництва</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -top-4 -right-4 bg-white rounded-lg shadow-lg p-4 hidden lg:block">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=center" alt="Співробітниця" class="w-10 h-10 rounded-full object-cover">
+                            <div>
+                                <p class="text-sm font-medium text-gray-900">Ана Стоянович</p>
+                                <p class="text-xs text-gray-600">Контролер якості</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-12 sm:py-16 lg:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Про компанію LaminatRS-TEX
+                </h2>
+                <p class="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ми - провідна компанія з виробництва якісних підлогових покриттів в Сербії, 
+                    що працює на ринку понад 15 років та активно розширюється в Європі.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold text-gray-900">
+                        Наша історія та досягнення
+                    </h3>
+                    <div class="space-y-4 text-gray-600">
+                        <p>
+                            LaminatRS-TEX була заснована в 2008 році як невелика сімейна компанія 
+                            з виробництва ламінату. За роки роботи ми виросли в одну з найбільших 
+                            компаній галузі в регіоні.
+                        </p>
+                        <p>
+                            Сьогодні ми маємо сучасні виробничі потужності в Сербії, Німеччині 
+                            та Італії, що дозволяє нам забезпечувати високу якість продукції 
+                            та швидкі терміни поставок.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-orange-50 rounded-lg p-6 text-center">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=100&h=100&fit=crop&crop=center" alt="Досвід" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-2">15+ років</h4>
+                        <p class="text-sm text-gray-600">Досвіду на ринку</p>
+                    </div>
+                    <div class="bg-orange-50 rounded-lg p-6 text-center">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=100&h=100&fit=crop&crop=center" alt="Команда" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-2">200+</h4>
+                        <p class="text-sm text-gray-600">Співробітників</p>
+                    </div>
+                    <div class="bg-orange-50 rounded-lg p-6 text-center">
+                        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=100&h=100&fit=crop&crop=center" alt="Європа" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-2">3 країни</h4>
+                        <p class="text-sm text-gray-600">Виробництва</p>
+                    </div>
+                    <div class="bg-orange-50 rounded-lg p-6 text-center">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=100&h=100&fit=crop&crop=center" alt="Ріст" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-2">50+</h4>
+                        <p class="text-sm text-gray-600">Партнерів</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Наша продукція
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Широкий асортимент якісних підлогових покриттів та палетів 
+                    для різних потреб та бюджетів
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=300&fit=crop')">
+                        <div class="h-full bg-black bg-opacity-30 flex items-center justify-center">
+                            <span class="text-white text-4xl font-bold">Ламінат</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">
+                            Ламінат Premium
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Високоякісний ламінат з покриттям класу 33, ідеальний для житлових та комерційних приміщень.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-orange-600">
+                                €15-25/м²
+                            </span>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="mr-1">📦</span>
+                                В наявності
+                            </div>
+                        </div>
+                        <button onclick="openProductModal('laminate-premium')" class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=300&fit=crop')">
+                        <div class="h-full bg-black bg-opacity-30 flex items-center justify-center">
+                            <span class="text-white text-4xl font-bold">Паркет</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">
+                            Паркет Дубовий
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Натуральний дубовий паркет з європейського дерева, оброблений за традиційними технологіями.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-orange-600">
+                                €45-65/м²
+                            </span>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="mr-1">📦</span>
+                                В наявності
+                            </div>
+                        </div>
+                        <button onclick="openProductModal('parquet-oak')" class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500&h=300&fit=crop')">
+                        <div class="h-full bg-black bg-opacity-30 flex items-center justify-center">
+                            <span class="text-white text-4xl font-bold">Палети</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">
+                            Палети Європалети
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Стандартні європалети з якісної сосни, відповідають міжнародним стандартам.
+                        </p>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-2xl font-bold text-orange-600">
+                                €8-12/шт
+                            </span>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <span class="mr-1">📦</span>
+                                В наявності
+                            </div>
+                        </div>
+                        <button onclick="openProductModal('pallets-euro')" class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Замовити
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="career" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Відкриті вакансії
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Приєднуйтесь до нашої команди та отримайте можливість працювати 
+                    в міжнародній компанії з перспективою кар'єрного росту в Європі
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Job 1 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=500&h=300&fit=crop')">
+                        <div class="h-full bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-3xl font-bold text-center">Оператор<br>виробництва</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">
+                            Оператор виробництва
+                        </h3>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">💰</span>
+                                <span class="font-medium text-green-600">€800-1200/місяць</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">📍</span>
+                                Белград, Сербія
+                            </div>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">⏰</span>
+                                Повний робочий день
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4 text-sm">
+                            Шукаємо операторів для роботи на сучасному обладнанні з виробництва ламінату та паркету.
+                        </p>
+                        <button class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Подати заявку
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=300&fit=crop')">
+                        <div class="h-full bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-3xl font-bold text-center">Контролер<br>якості</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">
+                            Контролер якості
+                        </h3>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">💰</span>
+                                <span class="font-medium text-green-600">€900-1300/місяць</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">📍</span>
+                                Белград, Сербія
+                            </div>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">⏰</span>
+                                Повний робочий день
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4 text-sm">
+                            Відповідаємо за контроль якості всієї продукції, що виходить з нашого виробництва.
+                        </p>
+                        <button class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Подати заявку
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500&h=300&fit=crop')">
+                        <div class="h-full bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white text-3xl font-bold text-center">Логістик</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">
+                            Логістик
+                        </h3>
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">💰</span>
+                                <span class="font-medium text-green-600">€1000-1400/місяць</span>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">📍</span>
+                                Белград, Сербія
+                            </div>
+                            <div class="flex items-center text-sm text-gray-600">
+                                <span class="mr-2">⏰</span>
+                                Повний робочий день
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4 text-sm">
+                            Керуємо логістичними процесами, включаючи складування, упаковку та відвантаження продукції.
+                        </p>
+                        <button class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Подати заявку
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Наші партнери
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ми пишаємося довгостроковими партнерськими відносинами з провідними 
+                    компаніями Сербії та регіону
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=100&h=100&fit=crop&crop=center" alt="Mega Market" class="w-12 h-12 mr-3 rounded-full object-cover">
+                        <div>
+                            <h3 class="font-bold text-gray-900">Mega Market Serbia</h3>
+                            <p class="text-sm text-gray-600">Найбільша мережа супермаркетів</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-3 text-sm">
+                        Постачаємо ламінат та паркет для нових магазинів по всій країні. Співпраця триває 8 років.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=100&h=100&fit=crop&crop=center" alt="Delta City" class="w-12 h-12 mr-3 rounded-full object-cover">
+                        <div>
+                            <h3 class="font-bold text-gray-900">Delta City</h3>
+                            <p class="text-sm text-gray-600">Торговий центр в Белграді</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-3 text-sm">
+                        Виконали підлогові покриття для всіх рівнів торгового центру. Проект завершено вчасно.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 rounded-lg p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=100&h=100&fit=crop&crop=center" alt="Serbian Railways" class="w-12 h-12 mr-3 rounded-full object-cover">
+                        <div>
+                            <h3 class="font-bold text-gray-900">Serbian Railways</h3>
+                            <p class="text-sm text-gray-600">Залізнична компанія Сербії</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-3 text-sm">
+                        Постачаємо палети для логістичних операцій. Надійний партнер протягом 5 років.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- International Workers Section -->
+    <section class="py-20 bg-gradient-to-r from-orange-50 to-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Робота в Сербії для іноземців
+                </h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto">
+                    LaminatRS-TEX пропонує робочі місця для громадян різних країн світу. 
+                    Ми допомагаємо з оформленням всіх необхідних документів та віз для роботи в Сербії.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 mb-16">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">
+                            Робота в Сербії для індійців
+                        </h3>
+                        <p class="text-gray-700 mb-4">
+                            Якщо ви шукаєте роботу в Сербії для індійців, LaminatRS-TEX пропонує 
+                            відмінні можливості для кар'єрного росту. Наша компанія активно 
+                            працює з громадянами Індії та надає повну підтримку в оформленні 
+                            документів для роботи в Сербії.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">
+                            Робота в Сербії для непальців
+                        </h3>
+                        <p class="text-gray-700 mb-4">
+                            Для тих, хто шукає роботу в Сербії для непальців, ми пропонуємо 
+                            стабільну роботу з конкурентною заробітною платою. Наша компанія 
+                            має досвід роботи з громадянами Непалу та розуміє особливості 
+                            оформлення документів для роботи в Сербії.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">
+                            Наші послуги
+                        </h3>
+                        <div class="grid gap-4">
+                            <div class="flex items-start space-x-3 p-4 bg-white rounded-lg shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=100&h=100&fit=crop&crop=center" alt="Документи" class="w-8 h-8 rounded-full object-cover">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Оформлення документів</h4>
+                                    <p class="text-sm text-gray-600">Повний пакет документів для роботи в Сербії</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3 p-4 bg-white rounded-lg shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=100&h=100&fit=crop&crop=center" alt="Віза" class="w-8 h-8 rounded-full object-cover">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Візова підтримка</h4>
+                                    <p class="text-sm text-gray-600">Допомога з отриманням робочої візи</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg p-6 shadow-sm">
+                        <h4 class="font-bold text-gray-900 mb-4">Переваги роботи з нами:</h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center space-x-2">
+                                <span class="text-green-500">✓</span>
+                                <span class="text-sm text-gray-700">Офіційне оформлення з повним пакетом документів</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-green-500">✓</span>
+                                <span class="text-sm text-gray-700">Конкурентна заробітна плата вище середньої по країні</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-green-500">✓</span>
+                                <span class="text-sm text-gray-700">Безкоштовне житло та харчування</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <span class="text-green-500">✓</span>
+                                <span class="text-sm text-gray-700">Можливість кар'єрного росту в Європі</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">
+                    Країни наших співробітників
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="text-center p-4 bg-gray-50 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=100&h=100&fit=crop&crop=center" alt="Індія" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-1">Індія</h4>
+                        <p class="text-sm font-medium text-orange-600">25+ працівників</p>
+                    </div>
+                    <div class="text-center p-4 bg-gray-50 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=100&h=100&fit=crop&crop=center" alt="Непал" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-1">Непал</h4>
+                        <p class="text-sm font-medium text-orange-600">15+ працівників</p>
+                    </div>
+                    <div class="text-center p-4 bg-gray-50 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=100&h=100&fit=crop&crop=center" alt="Бангладеш" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-1">Бангладеш</h4>
+                        <p class="text-sm font-medium text-orange-600">20+ працівників</p>
+                    </div>
+                    <div class="text-center p-4 bg-gray-50 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=100&h=100&fit=crop&crop=center" alt="Філіппіни" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-1">Філіппіни</h4>
+                        <p class="text-sm font-medium text-orange-600">12+ працівників</p>
+                    </div>
+                    <div class="text-center p-4 bg-gray-50 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1519904981063-e0f6c97d04b2?w=100&h=100&fit=crop&crop=center" alt="Україна" class="w-12 h-12 mx-auto mb-2 rounded-full object-cover">
+                        <h4 class="font-bold text-gray-900 mb-1">Україна</h4>
+                        <p class="text-sm font-medium text-orange-600">18+ працівників</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Зв'яжіться з нами
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Маєте питання про роботу або продукцію? Ми завжди готові допомогти 
+                    та надати всю необхідну інформацію
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">
+                            Контактна інформація
+                        </h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=100&h=100&fit=crop&crop=center" alt="Адреса" class="w-8 h-8 rounded-full object-cover">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Адреса</h4>
+                                    <p class="text-gray-600">
+                                        Белград, Сербія<br />
+                                        вул. Виробнича, 123<br />
+                                        Поштовий індекс: 11000
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&h=100&fit=crop&crop=center" alt="Телефон" class="w-8 h-8 rounded-full object-cover">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Телефони</h4>
+                                    <p class="text-gray-600">
+                                        +381 60 123 4567 (мобільний)<br />
+                                        +381 11 234 5678 (офіс)<br />
+                                        +381 11 234 5679 (факс)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=100&h=100&fit=crop&crop=center" alt="Email" class="w-8 h-8 rounded-full object-cover">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Email</h4>
+                                    <p class="text-gray-600">
+                                        office@LaminatRS-tex.com<br />
+                                        hr@LaminatRS-tex.com<br />
+                                        sales@LaminatRS-tex.com
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-sm">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">
+                        Надішліть нам повідомлення
+                    </h3>
+                    
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">
+                                    Ім'я *
+                                </label>
+                                <input
+                                    type="text"
+                                    required
+                                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500"
+                                    placeholder="Ваше ім'я"
+                                />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">
+                                    Телефон *
+                                </label>
+                                <input
+                                    type="tel"
+                                    required
+                                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500"
+                                    placeholder="+381 60 123 4567"
+                                />
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">
+                                Email
+                            </label>
+                            <input
+                                type="email"
+                                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500"
+                                placeholder="your@email.com"
+                            />
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">
+                                Тема
+                            </label>
+                            <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500">
+                                <option>Оберіть тему</option>
+                                <option>Питання про роботу</option>
+                                <option>Запит про продукцію</option>
+                                <option>Співпраця</option>
+                                <option>Інше</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">
+                                Повідомлення *
+                            </label>
+                            <textarea
+                                required
+                                rows="4"
+                                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500"
+                                placeholder="Опишіть ваше питання або запит..."
+                            ></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Надіслати повідомлення
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="py-16">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-8 h-8 gradient-bg rounded-lg flex items-center justify-center">
+                                <span class="text-white font-bold text-lg">L</span>
+                            </div>
+                            <div class="flex flex-col">
+                                <span class="text-xl font-bold text-white">LaminatRS</span>
+                                <span class="text-xs text-gray-400 -mt-1">TEX</span>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            LaminatRS-TEX - провідна компанія з виробництва якісних підлогових покриттів 
+                            в Сербії з можливостями кар'єрного росту в Європі.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h3 class="text-lg font-bold">Продукція</h3>
+                        <ul class="space-y-2 text-sm text-gray-300">
+                            <li><a href="#" class="hover:text-white transition-colors">Ламінат Premium</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Ламінат Luxury</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Паркет Дубовий</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Палети Європалети</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h3 class="text-lg font-bold">Кар'єра</h3>
+                        <ul class="space-y-2 text-sm text-gray-300">
+                            <li><a href="#" class="hover:text-white transition-colors">Робота в Сербії</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Робота для індійців</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Робота для непальців</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Робота в Європі</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h3 class="text-lg font-bold">Контакти</h3>
+                        <div class="space-y-3 text-sm text-gray-300">
+                            <div class="flex items-start space-x-3">
+                                <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=50&h=50&fit=crop&crop=center" alt="Адреса" class="w-4 h-4 rounded-full object-cover">
+                                <div>
+                                    <p>Белград, Сербія</p>
+                                    <p>вул. Виробнича, 123</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=50&h=50&fit=crop&crop=center" alt="Телефон" class="w-4 h-4 rounded-full object-cover">
+                                <div>
+                                    <p>+381 60 123 4567</p>
+                                    <p>+381 11 234 5678</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=50&h=50&fit=crop&crop=center" alt="Email" class="w-4 h-4 rounded-full object-cover">
+                                <p>office@LaminatRS-tex.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 py-8">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="text-sm text-gray-400">
+                        <p>&copy; 2024 LaminatRS-TEX. Всі права захищені.</p>
+                        <p class="mt-1">Виробництво підлогових покриттів в Сербії, Німеччині та Італії</p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-end">
+                        <button class="border border-gray-600 text-gray-300 px-4 py-2 rounded text-sm hover:bg-gray-800">
+                            Політика конфіденційності
+                        </button>
+                        <button class="border border-gray-600 text-gray-300 px-4 py-2 rounded text-sm hover:bg-gray-800">
+                            Умови використання
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 id="modalTitle" class="text-2xl font-bold text-gray-900">Ламінат Premium</h3>
+                    <button onclick="closeProductModal()" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <img id="modalImage" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=300&fit=crop" alt="Product" class="w-full h-64 object-cover rounded-lg">
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-gray-900 mb-2">Особливості:</h4>
+                        <ul id="modalFeatures" class="space-y-1 text-sm text-gray-600">
+                            <li>• Клас зносостійкості 33</li>
+                            <li>• Водостійкість</li>
+                            <li>• Легка установка</li>
+                            <li>• Гарантія 25 років</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border-t pt-6">
+                    <h4 class="font-bold text-gray-900 mb-4">Замовити продукцію</h4>
+                    <form onsubmit="submitOrder(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Ім'я *</label>
+                            <input type="text" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="Ваше ім'я">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Номер телефону *</label>
+                            <input type="tel" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="+381 60 123 4567">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Кількість продукції *</label>
+                            <input type="text" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500" placeholder="Наприклад: 50 м² або 100 шт">
+                        </div>
+                        <button type="submit" class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700">
+                            Надіслати замовлення
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu functionality
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on links
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Smooth scrolling function
+        function scrollToSection(sectionId) {
+            const target = document.getElementById(sectionId);
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Product data
+        const products = {
+            'laminate-premium': {
+                title: 'Ламінат Premium',
+                image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=300&fit=crop',
+                features: ['Клас зносостійкості 33', 'Водостійкість', 'Легка установка', 'Гарантія 25 років']
+            },
+            'parquet-oak': {
+                title: 'Паркет Дубовий',
+                image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=300&fit=crop',
+                features: ['Натуральне дерево', 'Європейська якість', 'Ручна обробка', 'Гарантія 50 років']
+            },
+            'pallets-euro': {
+                title: 'Палети Європалети',
+                image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500&h=300&fit=crop',
+                features: ['Стандарт EUR', 'Якісна сосна', 'Міжнародні стандарти', 'Гарантія якості']
+            }
+        };
+
+        // Modal functions
+        function openProductModal(productId) {
+            const product = products[productId];
+            if (product) {
+                document.getElementById('modalTitle').textContent = product.title;
+                document.getElementById('modalImage').src = product.image;
+                document.getElementById('modalFeatures').innerHTML = product.features.map(feature => `<li>• ${feature}</li>`).join('');
+                document.getElementById('productModal').classList.remove('hidden');
+            }
+        }
+
+        function closeProductModal() {
+            document.getElementById('productModal').classList.add('hidden');
+        }
+
+        function submitOrder(event) {
+            event.preventDefault();
+            alert('Дякуємо за ваше замовлення! Ми зв\'яжемося з вами найближчим часом.');
+            closeProductModal();
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handlers
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Дякуємо за ваше повідомлення! Ми зв\'яжемося з вами найближчим часом.');
+            });
+        });
+
+        // Button click handlers
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Зв\'язатися з нами') || 
+                button.textContent.includes('Подати заявку')) {
+                button.addEventListener('click', function() {
+                    alert('Дякуємо за ваш інтерес! Ми зв\'яжемося з вами найближчим часом.');
+                });
+            }
+        });
+
+        // Close modal when clicking outside
+        document.getElementById('productModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeProductModal();
+            }
+        });
+
+        // Language switching (placeholder functionality)
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('RS') || button.textContent.includes('EN')) {
+                button.addEventListener('click', function() {
+                    // Placeholder for language switching
+                    console.log('Language switching functionality would be implemented here');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
